@@ -54,3 +54,11 @@ Run the agent locally:
 
 ```bash
 node index.js
+
+---
+
+🔥 Example Commands
+
+node index.js "Find critical issues"
+node index.js "Suggest improvements"
+node index.js "Analyze for production readiness"
