@@ -1,0 +1,27 @@
+spec_version: "0.1.0"
+name: repomind-ai
+version: "1.0.0"
+description: "AI agent for repository analysis"
+
+model:
+  preferred: "ollama:llama3.2:1b@http://localhost:11434/v1"
+  fallback: ["openai:gpt-4o-mini"]
+  constraints:
+    temperature: 0.2
+    max_tokens: 4096
+
+tools:
+  - read
+
+runtime:
+  max_turns: 20
+  timeout: 120
+
+root: skills
+
+skills:
+  - repo-analyzer
+  - issue-generator
+  - readme-generator
+  - code-improver
+  - growth-hacker
